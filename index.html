@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assam Oil & Gas Leak - 2020</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Assam Gas & Oil Leak 2020</h1>
+</header>
+
+<main class="timeline">
+  <div class="event" onclick="openModal('May 27, 2020', 'Leak detected at Baghjan oil field.')">
+    <div class="marker"></div>
+    <div>
+      <h3>May 27, 2020</h3>
+      <p>Leak detected at Baghjan oil field.</p>
+    </div>
+  </div>
+
+  <div class="event" onclick="openModal('June 9, 2020', 'Major blowout and fire incident.')">
+    <div class="marker"></div>
+    <div>
+      <h3>June 9, 2020</h3>
+      <p>Major blowout and fire incident.</p>
+    </div>
+  </div>
+
+  <div class="event" onclick="openModal('June 10–15, 2020', 'Mass evacuations in affected villages.')">
+    <div class="marker"></div>
+    <div>
+      <h3>June 10–15, 2020</h3>
+      <p>Mass evacuations in affected villages.</p>
+    </div>
+  </div>
+
+  <div class="event" onclick="openModal('June 20, 2020', 'Containment efforts intensified.')">
+    <div class="marker"></div>
+    <div>
+      <h3>June 20, 2020</h3>
+      <p>Containment efforts intensified.</p>
+    </div>
+  </div>
+
+  <div class="event" onclick="openModal('November 2020', 'Fire controlled and leak sealed.')">
+    <div class="marker"></div>
+    <div>
+      <h3>November 2020</h3>
+      <p>Fire controlled and leak sealed.</p>
+    </div>
+  </div>
+</main>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-description"></p>
+  </div>
+</div>
+
+<script>
+function openModal(title, description) {
+  document.getElementById("modal-title").innerText = title;
+  document.getElementById("modal-description").innerText = description;
+  document.getElementById("modal").style.display = "flex";
+}
+
+function closeModal() {
+  document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
