@@ -1,0 +1,58 @@
+[
+  {
+    "year": "1990",
+    "title": "Event One",
+    "description": "This is the first event in the list.",
+    "imageURL": "https://via.placeholder.com/150",
+    "category": "History"
+  },
+  {
+    "year": "1995",
+    "title": "Event Two",
+    "description": "Something interesting happened this year.",
+    "imageURL": "https://via.placeholder.com/150",
+    "category": "Science"
+  },
+  {
+    "year": "2000",
+    "title": "Event Three",
+    "description": "The millennium year had some big changes.",
+    "imageURL": "https://via.placeholder.com/150",
+    "category": "Technology"
+  },
+  {
+    "year": "2005",
+    "title": "Event Four",
+    "description": "A memorable event occurred in 2005.",
+    "imageURL": "https://via.placeholder.com/150",
+    "category": "Sports"
+  },
+  {
+    "year": "2010",
+    "title": "Event Five",
+    "description": "Another cool event for this timeline.",
+    "imageURL": "https://via.placeholder.com/150",
+    "category": "Music"
+  },
+  {
+    "year": "2015",
+    "title": "Event Six",
+    "description": "People still talk about this one.",
+    "imageURL": "https://via.placeholder.com/150",
+    "category": "Movies"
+  },
+  {
+    "year": "2020",
+    "title": "Event Seven",
+    "description": "A year to remember for many reasons.",
+    "imageURL": "https://via.placeholder.com/150",
+    "category": "Global"
+  },
+  {
+    "year": "2024",
+    "title": "Event Eight",
+    "description": "The most recent event on our list.",
+    "imageURL": "https://via.placeholder.com/150",
+    "category": "News"
+  }
+]
